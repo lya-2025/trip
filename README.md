@@ -19,11 +19,13 @@ python -m http.server 8123
 - **景点卡片网格**：首页展示 10 个景点，含名称、城市、简介、标签与耗时/门票
 - **实时搜索**：按景点名称、城市或关键词过滤（带 200ms 防抖）
 - **分类筛选**：自然风光 / 历史人文 一键切换
+- **推荐路线**：首页 3 条跨城主题行程（历史人文 4 日 / 江南山水 5 日 / 高原秘境 6 日）
 - **详情页**：每处景点含图片轮播、8 个攻略区块（简介/交通/门票/路线/最佳时间/美食/住宿/注意事项）、6 张实用信息卡片
 - **页面内导航**：攻略区块锚点跳转 + 滚动联动高亮
-- **景点间导航**：底部上一个/下一个快捷入口，环形循环
-- **响应式布局**：桌面自适应多列、平板/手机自适应单列，移动端汉堡菜单
-- **无障碍**：内联 SVG 图标、`:focus-visible` 焦点环、`prefers-reduced-motion` 支持
+- **景点间导航**：导航栏「景点」下拉（全站 10 个入口）+ 底部上一个/下一个快捷入口，环形循环
+- **响应式布局**：375 / 768 / 1024 / 1440 四档断点，卡片栅格 1 / 2 / 4 列，移动端汉堡菜单
+- **真实图片**：每景点 3 张实景照片（Wikimedia Commons，CC BY-SA），`loading="lazy"` + `alt`，加载失败自动回落渐变占位符
+- **无障碍**：内联 SVG 图标、`:focus-visible` 焦点环、`aria-expanded` / `aria-controls` 状态同步、`prefers-reduced-motion` 支持
 
 ## 景点列表
 
@@ -51,7 +53,37 @@ data/spots.json         景点结构化数据（供首页 fetch 加载）
 assets/images/          景点图片（Wikimedia Commons，CC BY-SA，30 张）
 ATTRIBUTION.md          图片版权与致谢
 旅行攻略网站需求.md      需求文档
+AGENTS.md               协作协议（CODEMAP 导航约束）
+CODEMAP.md              代码导航索引（css/ js/ data/ spots/ assets/ 各有一份）
+.verify/check.cjs       验收自检脚本（截图与报告不入库）
 ```
+
+## 验收自检
+
+`.verify/check.cjs` 是一个 Playwright 脚本，把需求文档 §十 的 8 条验收标准翻译成 **37 项可重复执行的断言**（复用系统已装的 Edge，无需下载浏览器；全部通过时退出码为 0）。
+
+```bash
+npm install -g playwright          # 终端 A 之前执行一次
+python -m http.server 8123         # 终端 A：本地预览
+node .verify/check.cjs             # 终端 B：跑验收
+```
+
+| 验收标准 | 脚本断言 |
+|----------|----------|
+| 1 首页 10 卡片、搜索筛选可用 | 卡片数 10；搜索「西安」命中 1 且清空可恢复；自然风光 4 / 历史人文 6；10 个详情页均能 `HTTP 200` 读到 `data/spots.json` |
+| 2 详情页含 8 个攻略区块 | 10 个页面的 `.detail-section` 数量均为 8 |
+| 3 手机 / 平板 / 桌面正常显示 | 375 / 768 / 900 / 1024 / 1440px 下首页栅格列数依次为 1 / 1 / 2 / 4 / 4，且各页 `scrollWidth` 无横向溢出 |
+| 4 导航和跳转正常 | 汉堡菜单可切换、景点下拉含 10 个入口、`Escape` 可关闭、锚点与区块一一对应、详情页之间可经下拉跳转、上下景点入口存在 |
+| 5 轮播和返回顶部可用 | 轮播「下一张」后位移与高亮圆点同步；滚动 800px 后返回顶部按钮进入 `visible` |
+| 6 无 console 报错 | 每页 console error / pageerror / 请求失败 / `HTTP ≥ 400` 计数均为 0 |
+| 7 文件组织符合目录规范 | 卡片与轮播图片均带 `alt` 与 `loading="lazy"`；图片加载失败回落渐变占位符；导航不直链需求文档 |
+| 8 Git 提交完整、已推送远程 | 见下方提交记录与 [CODEMAP.md](CODEMAP.md) 的 `commit:` 字段 |
+
+截图与 `report.json` 输出到 `.verify/`，除 `check.cjs` 本身外均不入库。
+
+## 代码导航
+
+根目录 [CODEMAP.md](CODEMAP.md) 是分层索引入口，`css/`、`js/`、`data/`、`spots/`、`assets/` 各自带有目录级 `CODEMAP.md`；协作约定见 [AGENTS.md](AGENTS.md)。
 
 ## License
 
