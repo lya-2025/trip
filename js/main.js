@@ -15,9 +15,14 @@ const FALLBACK_SPOTS = [
 let allSpots = [];
 
 /* ===== Load Data ===== */
+/* 站点根目录标记：详情页位于 spots/ 子目录，资源需回退一级 */
+function inSpotSubdir() {
+  return /\/spots\/[^/]*$/.test(location.pathname);
+}
+
 async function loadSpots() {
   try {
-    const res = await fetch('data/spots.json');
+    const res = await fetch((inSpotSubdir() ? '../' : '') + 'data/spots.json');
     if (!res.ok) throw new Error('fetch failed');
     return await res.json();
   } catch {
@@ -83,7 +88,7 @@ function renderCards(spots) {
 function renderSpotMenu(spots) {
   const menu = document.querySelector('.nav-dropdown-menu');
   if (!menu) return;
-  const prefix = document.getElementById('grid') ? 'spots/' : '';
+  const prefix = inSpotSubdir() ? '' : 'spots/';
   menu.innerHTML = spots.map(s =>
     `<a href="${prefix}${s.id}.html">${s.name}</a>`
   ).join('');
