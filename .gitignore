@@ -22,5 +22,6 @@ Thumbs.db
 # Tool caches (generated, not part of the site)
 .zread/
 
-# Local verification artifacts (screenshots / logs)
-.verify/
+# Local verification artifacts (screenshots / logs); the checker script itself is tracked
+.verify/*
+!.verify/check.cjs
