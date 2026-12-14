@@ -12,9 +12,13 @@
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
       Trip
     </a>
-    <button class="nav-toggle" aria-label="菜单"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
-    <div class="nav-links">
+    <button class="nav-toggle" aria-label="菜单" aria-controls="navLinks" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <div class="nav-links" id="navLinks">
       <a href="../index.html">首页</a>
+      <div class="nav-dropdown">
+        <a href="#" class="nav-dropdown-trigger" aria-haspopup="true" aria-controls="navSpotMenu" aria-expanded="false">景点</a>
+        <div class="nav-dropdown-menu" id="navSpotMenu"></div>
+      </div>
       <a href="guilin.html">上一个</a>
       <a href="lijiang.html">下一个</a>
     </div>
@@ -31,9 +35,9 @@
   </header>
   <div class="carousel">
     <div class="carousel-track">
-      <div class="carousel-slide" style="background-image:url(../assets/images/potala-palace-1.jpg),linear-gradient(135deg,#4a148c,#7b1fa2)"></div>
-      <div class="carousel-slide" style="background-image:url(../assets/images/potala-palace-2.jpg),linear-gradient(135deg,#6a1b9a,#9c27b0)"></div>
-      <div class="carousel-slide" style="background-image:url(../assets/images/potala-palace-3.jpg),linear-gradient(135deg,#4a148c,#ba68c8)"></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#4a148c,#7b1fa2)"><img src="../assets/images/potala-palace-1.jpg" alt="布达拉宫 第 1 张实景照片" loading="lazy" decoding="async" /></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#6a1b9a,#9c27b0)"><img src="../assets/images/potala-palace-2.jpg" alt="布达拉宫 第 2 张实景照片" loading="lazy" decoding="async" /></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#4a148c,#ba68c8)"><img src="../assets/images/potala-palace-3.jpg" alt="布达拉宫 第 3 张实景照片" loading="lazy" decoding="async" /></div>
     </div>
     <button class="carousel-btn prev" aria-label="上一张"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
     <button class="carousel-btn next" aria-label="下一张"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
@@ -53,6 +57,7 @@
       <h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>景点简介</h2>
       <p>布达拉宫坐落于拉萨红山之巅，海拔 3700 米，是世界上海拔最高的宫殿。始建于公元 7 世纪松赞干布时期，后经五世达赖喇嘛扩建，成为历代达赖喇嘛的冬宫和西藏政教合一的权力中心。</p>
       <p>宫殿主体分为白宫（政务区）和红宫（宗教区），内部珍藏大量佛经、壁画、唐卡和灵塔，其中五世达赖灵塔耗黄金 3700 余两。1994 年被列入世界文化遗产，是藏传佛教的圣地和藏族建筑艺术的巅峰。</p>
+      <p>核心看点是白宫与红宫的垂直空间关系、历代达赖灵塔，以及从药王山观景台看到的布达拉宫全景。宫内参观限时且通道单向，建议把抵达拉萨的第一天留给适应海拔，再预约上午的入宫时段——它既是建筑与宗教艺术的高峰，也是理解西藏历史最集中的一站。</p>
     </section>
     <section class="detail-section" id="transport">
       <h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>交通指南</h2>
@@ -70,6 +75,9 @@
         <li>每日限 5000 人，必须提前一天预约</li>
         <li>参观时间限 1 小时，超时会清场</li>
         <li>预约方式：布达拉宫官网或微信小程序</li>
+        <li><strong>票价档位</strong>：旺季与淡季价格为成人票，半价票适用于符合条件的学生与未成年人等群体</li>
+        <li><strong>老人 / 儿童</strong>：老人与儿童凭证享受门票减免；宫内通道狭窄、台阶多且海拔高，高龄者与幼童请先评估体力并全程有人陪同</li>
+        <li><strong>优惠政策</strong>：现役军人、残疾人等按布达拉宫官方公示享受优惠；所有游客均需提前实名预约，并按预约时段分批入宫</li>
       </ul>
     </section>
     <section class="detail-section" id="routes">
@@ -97,6 +105,7 @@
         <li><strong>藏面</strong>：搭配甜茶的经典早餐，人均 10-15 元</li>
         <li><strong>糌粑</strong>：青稞面炒熟后捏成团，藏族主食</li>
         <li><strong>牦牛肉</strong>：风干牦牛肉是最佳伴手礼</li>
+        <li><strong>推荐餐厅</strong>：藏餐与川菜集中在八廓街、北京东路一带，糌粑、酥油茶、牦牛肉火锅是常见选择，人均 60-150 元；旺季热门餐厅饭点需要等位</li>
       </ul>
     </section>
     <section class="detail-section" id="stay">
@@ -115,6 +124,7 @@
         <li>宫殿内禁止拍照，尊重宗教场所</li>
         <li>爬宫殿台阶约 300 级，高海拔下体力消耗大，放慢节奏</li>
         <li>必带：身份证、防晒霜、墨镜、厚外套、高原药品</li>
+        <li><strong>文化禁忌</strong>：宫内按顺时针方向参观与转经，殿内不戴帽子、墨镜，不踩踏门槛，不指点或触摸佛像与经书，并与"禁止拍照"的规定一并遵守</li>
       </ul>
     </section>
     <nav class="spot-nav">

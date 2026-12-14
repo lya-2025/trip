@@ -12,9 +12,13 @@
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
       Trip
     </a>
-    <button class="nav-toggle" aria-label="菜单"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
-    <div class="nav-links">
+    <button class="nav-toggle" aria-label="菜单" aria-controls="navLinks" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <div class="nav-links" id="navLinks">
       <a href="../index.html">首页</a>
+      <div class="nav-dropdown">
+        <a href="#" class="nav-dropdown-trigger" aria-haspopup="true" aria-controls="navSpotMenu" aria-expanded="false">景点</a>
+        <div class="nav-dropdown-menu" id="navSpotMenu"></div>
+      </div>
       <a href="potala-palace.html">上一个</a>
       <a href="great-wall.html">下一个</a>
     </div>
@@ -31,9 +35,9 @@
   </header>
   <div class="carousel">
     <div class="carousel-track">
-      <div class="carousel-slide" style="background-image:url(../assets/images/lijiang-1.jpg),linear-gradient(135deg,#3e2723,#795548)"></div>
-      <div class="carousel-slide" style="background-image:url(../assets/images/lijiang-2.jpg),linear-gradient(135deg,#4e342e,#8d6e63)"></div>
-      <div class="carousel-slide" style="background-image:url(../assets/images/lijiang-3.jpg),linear-gradient(135deg,#3e2723,#a1887f)"></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#3e2723,#795548)"><img src="../assets/images/lijiang-1.jpg" alt="丽江古城 第 1 张实景照片" loading="lazy" decoding="async" /></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#4e342e,#8d6e63)"><img src="../assets/images/lijiang-2.jpg" alt="丽江古城 第 2 张实景照片" loading="lazy" decoding="async" /></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#3e2723,#a1887f)"><img src="../assets/images/lijiang-3.jpg" alt="丽江古城 第 3 张实景照片" loading="lazy" decoding="async" /></div>
     </div>
     <button class="carousel-btn prev" aria-label="上一张"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
     <button class="carousel-btn next" aria-label="下一张"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
@@ -53,6 +57,7 @@
       <h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>景点简介</h2>
       <p>丽江古城又名大研古镇，位于云南省丽江市，海拔约 2400 米，始建于宋末元初，距今已有八百余年历史。古城以纳西族东巴文化为核心，小桥流水、青瓦木楼、石板街巷构成了独特的高原水乡风貌。</p>
       <p>古城内没有城墙，据说因纳西族土司姓"木"，筑城如筑"困"字，故不设城墙。玉龙雪山在城北若隐若现，为古城增添了壮丽的自然背景。1997 年被列入世界文化遗产，是中国最浪漫的古镇之一。</p>
+      <p>核心看点是大研古城的水系与四方街、木府的土司建筑格局，以及始终横亘在城北的玉龙雪山。适合把丽江当作滇西北的中转基地：以古城为住点，一天上雪山、一天去束河或香格里拉方向。古城本身在清晨与傍晚最有生活气息，白天人流密集时更适合钻进小巷而不是走主街。</p>
     </section>
     <section class="detail-section" id="transport">
       <h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>交通指南</h2>
@@ -70,6 +75,9 @@
         <li>木府：40 元；万古楼：15 元</li>
         <li>玉龙雪山进山费：100 元 + 大索道 120 元</li>
         <li>古城全天开放，夜间最美</li>
+        <li><strong>票价档位</strong>：古城维护费面向进入古城的游客收取（票据需妥善保管，部分景点会查验），所列木府、万古楼、玉龙雪山价格均为成人票，全日制大学本科及以下学生凭有效学生证享受门票半价</li>
+        <li><strong>老人 / 儿童</strong>：60 周岁以上老人、未成年人凭有效证件在各收费景点享受免票或半价；玉龙雪山索道对儿童身高与健康状况有限制，需现场确认</li>
+        <li><strong>优惠政策</strong>：现役军人、残疾人等按国家规定享受减免；索道、环保车等交通费用一般不参与门票优惠</li>
       </ul>
     </section>
     <section class="detail-section" id="routes">
@@ -117,6 +125,7 @@
         <li>昼夜温差大，带一件外套</li>
         <li>玉龙雪山海拔 4506 米，需准备氧气瓶和厚衣物</li>
         <li>必带：防晒霜、墨镜、外套、舒适步行鞋</li>
+        <li><strong>文化禁忌</strong>：纳西族东巴文化中有火塘、三朵神等禁忌，进入民居或观看东巴仪式时请听从主人引导；古城是原住民的生活区，夜间请控制音量，拍摄老人与手艺人前先征得同意</li>
       </ul>
     </section>
     <nav class="spot-nav">

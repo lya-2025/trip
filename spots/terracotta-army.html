@@ -12,9 +12,13 @@
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
       Trip
     </a>
-    <button class="nav-toggle" aria-label="菜单"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
-    <div class="nav-links">
+    <button class="nav-toggle" aria-label="菜单" aria-controls="navLinks" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <div class="nav-links" id="navLinks">
       <a href="../index.html">首页</a>
+      <div class="nav-dropdown">
+        <a href="#" class="nav-dropdown-trigger" aria-haspopup="true" aria-controls="navSpotMenu" aria-expanded="false">景点</a>
+        <div class="nav-dropdown-menu" id="navSpotMenu"></div>
+      </div>
       <a href="forbidden-city.html">上一个</a>
       <a href="zhangjiajie.html">下一个</a>
     </div>
@@ -33,9 +37,9 @@
 
   <div class="carousel">
     <div class="carousel-track">
-      <div class="carousel-slide" style="background-image:url(../assets/images/terracotta-army-1.jpg),linear-gradient(135deg,#5d4037,#8d6e63)"></div>
-      <div class="carousel-slide" style="background-image:url(../assets/images/terracotta-army-2.jpg),linear-gradient(135deg,#4e342e,#795548)"></div>
-      <div class="carousel-slide" style="background-image:url(../assets/images/terracotta-army-3.jpg),linear-gradient(135deg,#3e2723,#6d4c41)"></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#5d4037,#8d6e63)"><img src="../assets/images/terracotta-army-1.jpg" alt="秦始皇兵马俑 第 1 张实景照片" loading="lazy" decoding="async" /></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#4e342e,#795548)"><img src="../assets/images/terracotta-army-2.jpg" alt="秦始皇兵马俑 第 2 张实景照片" loading="lazy" decoding="async" /></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#3e2723,#6d4c41)"><img src="../assets/images/terracotta-army-3.jpg" alt="秦始皇兵马俑 第 3 张实景照片" loading="lazy" decoding="async" /></div>
     </div>
     <button class="carousel-btn prev" aria-label="上一张"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
     <button class="carousel-btn next" aria-label="下一张"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
@@ -60,6 +64,7 @@
       <h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>景点简介</h2>
       <p>秦始皇兵马俑位于西安市临潼区，是秦始皇陵的陪葬坑，1974 年被当地农民打井时偶然发现。三个俑坑共出土陶俑、陶马近八千件，排列成恢宏的军阵，被誉为"世界第八大奇迹"。</p>
       <p>每个兵俑面容各异、神态生动，铠甲和发饰细节精确，展现了秦代高超的雕塑艺术和军事制度。一号坑规模最大，是步兵与战车混合方阵；二号坑为骑兵、弩兵混合编队；三号坑为统帅指挥部。</p>
+      <p>核心看点是一号坑正面的军阵、二号坑的弩兵与骑兵编列，以及铜车马展厅的车马工艺。建议先看俑坑、再进丽山园，并配一份讲解——八千件陶俑的"千人千面"只有在有人讲清行列关系之后才真正显出来。对历史、考古爱好者或做研学的家庭来说，这里的现场感是任何图片都无法替代的。</p>
     </section>
 
     <section class="detail-section" id="transport">
@@ -79,6 +84,9 @@
         <li>门票包含秦始皇陵遗址公园，两景区间有免费摆渡车</li>
         <li>开放时间：08:30-18:00（淡季 17:00 清场）</li>
         <li>需提前在官方平台预约购票</li>
+        <li><strong>票价档位</strong>：淡旺季价格为成人全价，全日制大学本科及以下学生凭有效学生证享受半价</li>
+        <li><strong>老人 / 儿童</strong>：60 周岁以上老人凭身份证、未成年人凭证件享受免票或半价；6 周岁以下或身高 1.2 米以下儿童在成人陪同下免票，年龄口径以景区当日公示为准</li>
+        <li><strong>优惠政策</strong>：现役军人、残疾人等按国家规定享受减免；优惠票同样需要提前实名预约</li>
       </ul>
     </section>
 
@@ -109,6 +117,7 @@
         <li><strong>羊肉泡馍</strong>：掰馍煮汤，浓郁暖胃，人均 30-40 元</li>
         <li><strong>biangbiang 面</strong>：宽如裤带的面条，酸辣筋道</li>
         <li>推荐去回民街或永兴坊品尝西安小吃</li>
+        <li><strong>推荐餐厅</strong>：景区内以连锁快餐为主，建议返回临潼或西安市区用餐；老字号可选西安饭庄、老孙家羊肉泡馍，人均 40-100 元</li>
       </ul>
     </section>
 
@@ -119,6 +128,7 @@
         <li><strong>经济型</strong>：200-300 元/晚</li>
         <li><strong>舒适型</strong>：400-800 元/晚</li>
         <li>临潼也有酒店，但选择少且性价比不如市区</li>
+        <li><strong>预订建议</strong>：兵马俑实行实名预约且旺季限流，建议提前 1-3 天订票并尽量选早场（08:30 开馆）；住宿多回西安城墙内或钟楼周边，往返临潼以地铁 9 号线加接驳公交或游 5 路（306）最方便</li>
       </ul>
     </section>
 
@@ -129,6 +139,8 @@
         <li>禁止使用闪光灯和三脚架</li>
         <li>强烈建议租讲解器（20 元）或请导游，否则很难理解内容</li>
         <li>景区内无餐饮，自带水和零食</li>
+        <li><strong>天气穿着</strong>：西安夏季炎热、冬季干冷，俑坑内温度明显低于夏季室外，建议随身带一件薄外套；参观全程以步行为主，穿舒适的鞋</li>
+        <li><strong>文化禁忌</strong>：俑坑内禁止使用闪光灯（保护残留彩绘），不要跨越警戒线；讲解请选馆方讲解或正规讲解器，避免轻信野生导游的演义说法</li>
       </ul>
     </section>
 

@@ -12,9 +12,13 @@
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
       Trip
     </a>
-    <button class="nav-toggle" aria-label="菜单"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
-    <div class="nav-links">
+    <button class="nav-toggle" aria-label="菜单" aria-controls="navLinks" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <div class="nav-links" id="navLinks">
       <a href="../index.html">首页</a>
+      <div class="nav-dropdown">
+        <a href="#" class="nav-dropdown-trigger" aria-haspopup="true" aria-controls="navSpotMenu" aria-expanded="false">景点</a>
+        <div class="nav-dropdown-menu" id="navSpotMenu"></div>
+      </div>
       <a href="lijiang.html">上一个</a>
       <a href="forbidden-city.html">下一个</a>
     </div>
@@ -33,9 +37,9 @@
 
   <div class="carousel">
     <div class="carousel-track">
-      <div class="carousel-slide" style="background-image:url(../assets/images/great-wall-1.jpg),linear-gradient(135deg,#4a3728,#8b6914)"></div>
-      <div class="carousel-slide" style="background-image:url(../assets/images/great-wall-2.jpg),linear-gradient(135deg,#5d4037,#a08040)"></div>
-      <div class="carousel-slide" style="background-image:url(../assets/images/great-wall-3.jpg),linear-gradient(135deg,#3e2723,#795548)"></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#4a3728,#8b6914)"><img src="../assets/images/great-wall-1.jpg" alt="八达岭长城 第 1 张实景照片" loading="lazy" decoding="async" /></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#5d4037,#a08040)"><img src="../assets/images/great-wall-2.jpg" alt="八达岭长城 第 2 张实景照片" loading="lazy" decoding="async" /></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#3e2723,#795548)"><img src="../assets/images/great-wall-3.jpg" alt="八达岭长城 第 3 张实景照片" loading="lazy" decoding="async" /></div>
     </div>
     <button class="carousel-btn prev" aria-label="上一张"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
     <button class="carousel-btn next" aria-label="下一张"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
@@ -67,6 +71,7 @@
       <h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>景点简介</h2>
       <p>八达岭长城位于北京市延庆区，是万里长城最具代表性的一段。始建于明代，城墙依山势而筑，蜿蜒于群山之间，气势磅礴。八达岭之名源于"居庸之险不在关城而在八达岭"，是古代重要的军事关隘。</p>
       <p>作为最早开放的长城景区，八达岭设施完善，是大多数游客的首选。登临城头，远眺群山起伏，城墙如巨龙盘踞山脊，令人叹为观止。毛泽东"不到长城非好汉"的题词更赋予了它特殊的文化意义。</p>
+      <p>核心看点在北八楼一带的连续城墙与敌楼群：从城口到最高点约需一小时，可以一次看全长城的关城、墙台与烽火台结构。若行程只有一天，八达岭是长城沿线交通最便利、配套最成熟的一段，适合第一次来北京、希望用最低成本完成"登长城"体验的旅行者。</p>
     </section>
 
     <section class="detail-section" id="transport">
@@ -87,6 +92,8 @@
         <li>缆车：单程 100 元，往返 140 元</li>
         <li>开放时间：旺季 06:30-19:00，淡季 07:30-18:00</li>
         <li>购票方式：需提前在"八达岭长城"官方平台线上预约，限流每日 6.5 万人次</li>
+        <li><strong>老人 / 儿童</strong>：60 周岁以上凭有效身份证件、未成年人凭证件按公示享受优惠或免票；6 周岁以下或身高 1.2 米以下儿童在成人陪同下免票</li>
+        <li><strong>优惠政策</strong>：现役军人、残疾人等按国家规定享受减免；价格档位与检票方式以景区当日公示为准</li>
       </ul>
     </section>
 
@@ -136,6 +143,7 @@
         <li>春秋季风大，带防风外套；夏季注意防晒补水</li>
         <li>景区无遮阴处，做好防晒准备</li>
         <li>必带：身份证（检票用）、水、零食、防晒霜</li>
+        <li><strong>文化禁忌</strong>：城墙与敌楼属文物保护单位，禁止刻字、翻越护栏和在非开放段攀爬；无人机需遵守景区禁飞规定</li>
       </ul>
     </section>
 

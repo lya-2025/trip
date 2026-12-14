@@ -12,9 +12,13 @@
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
       Trip
     </a>
-    <button class="nav-toggle" aria-label="菜单"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
-    <div class="nav-links">
+    <button class="nav-toggle" aria-label="菜单" aria-controls="navLinks" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <div class="nav-links" id="navLinks">
       <a href="../index.html">首页</a>
+      <div class="nav-dropdown">
+        <a href="#" class="nav-dropdown-trigger" aria-haspopup="true" aria-controls="navSpotMenu" aria-expanded="false">景点</a>
+        <div class="nav-dropdown-menu" id="navSpotMenu"></div>
+      </div>
       <a href="great-wall.html">上一个</a>
       <a href="terracotta-army.html">下一个</a>
     </div>
@@ -33,9 +37,9 @@
 
   <div class="carousel">
     <div class="carousel-track">
-      <div class="carousel-slide" style="background-image:url(../assets/images/forbidden-city-1.jpg),linear-gradient(135deg,#7a1f1f,#c0392b)"></div>
-      <div class="carousel-slide" style="background-image:url(../assets/images/forbidden-city-2.jpg),linear-gradient(135deg,#8b0000,#d4a017)"></div>
-      <div class="carousel-slide" style="background-image:url(../assets/images/forbidden-city-3.jpg),linear-gradient(135deg,#5d1015,#a04050)"></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#7a1f1f,#c0392b)"><img src="../assets/images/forbidden-city-1.jpg" alt="故宫博物院 第 1 张实景照片" loading="lazy" decoding="async" /></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#8b0000,#d4a017)"><img src="../assets/images/forbidden-city-2.jpg" alt="故宫博物院 第 2 张实景照片" loading="lazy" decoding="async" /></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#5d1015,#a04050)"><img src="../assets/images/forbidden-city-3.jpg" alt="故宫博物院 第 3 张实景照片" loading="lazy" decoding="async" /></div>
     </div>
     <button class="carousel-btn prev" aria-label="上一张"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
     <button class="carousel-btn next" aria-label="下一张"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
@@ -60,6 +64,7 @@
       <h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>景点简介</h2>
       <p>故宫又称紫禁城，位于北京中轴线中心，是明清两代的皇家宫殿，距今已有六百余年历史。占地约 72 万平方米，拥有大小宫殿七十多座，房屋九千余间，是世界上现存规模最大、保存最完整的木质结构古建筑群。</p>
       <p>故宫现为故宫博物院，馆藏文物超过 186 万件，涵盖书画、陶瓷、青铜器、玉器等门类，是中国古代宫廷文化与艺术的集大成者。1987 年被列为世界文化遗产。</p>
+      <p>核心看点是前三殿（太和、中和、保和）与后三宫的皇家建筑格局，以及珍宝馆、钟表馆里的宫廷器物。建议留出整整一天，午门进、神武门出，沿中轴线看完大建筑再拐进东西两侧的展馆——这是理解古代宫廷礼制与建筑等级最直接的一份教材。</p>
     </section>
 
     <section class="detail-section" id="transport">
@@ -78,6 +83,9 @@
         <li>珍宝馆、钟表馆需另购票，各 10 元</li>
         <li>开放时间：08:30-17:00（淡季提前至 16:30 清场），周一闭馆</li>
         <li>必须提前在"故宫博物院"官方微信/网站实名预约，每日限 8 万人次</li>
+        <li><strong>票价档位</strong>：上述淡旺季价格为成人全价，全日制大学本科及以下学历学生凭有效学生证享受半价</li>
+        <li><strong>老人 / 儿童</strong>：60 周岁以上老人、18 周岁以下未成年人按故宫公示的优惠条件凭证入院；6 周岁以下或身高 1.2 米以下儿童须由成人陪同</li>
+        <li><strong>优惠政策</strong>：残疾人、现役军人等按国家规定享受优待；所有观众（含优惠人群）都必须提前实名预约</li>
       </ul>
     </section>
 
@@ -115,6 +123,7 @@
         <li><strong>经济型</strong>：前门/王府井附近快捷酒店，200-400 元/晚</li>
         <li><strong>舒适型</strong>：北京饭店、王府井希尔顿等，600-1200 元/晚</li>
         <li>建议住在地铁 1 号线沿线，方便前往故宫和市内其他景点</li>
+        <li><strong>预订建议</strong>：故宫门票需按官方渠道提前放票时间预约，节假日常在上架后很快售罄；住宿建议选地铁 1 号线、8 号线沿线（王府井、前门、珠市口），步行可达午门，也便于配合预约的入院时段</li>
       </ul>
     </section>
 
@@ -125,6 +134,8 @@
         <li>禁止携带大型背包入内，可在午门免费寄存</li>
         <li>宫殿内部多数不开放入内参观，仅能外观</li>
         <li>必带：身份证、预约二维码、舒适鞋子、水</li>
+        <li><strong>天气穿着</strong>：宫廷广场几乎没有遮阴，夏季需遮阳帽并及时补水，冬季风大需保暖；地面为砖石，雨天湿滑，建议穿防滑鞋</li>
+        <li><strong>文化禁忌</strong>：殿内多数区域不开放且禁止拍照、触摸文物；请保持安静，不要攀爬汉白玉栏杆或在台阶中央久坐</li>
       </ul>
     </section>
 

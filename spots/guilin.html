@@ -12,9 +12,13 @@
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
       Trip
     </a>
-    <button class="nav-toggle" aria-label="菜单"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
-    <div class="nav-links">
+    <button class="nav-toggle" aria-label="菜单" aria-controls="navLinks" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <div class="nav-links" id="navLinks">
       <a href="../index.html">首页</a>
+      <div class="nav-dropdown">
+        <a href="#" class="nav-dropdown-trigger" aria-haspopup="true" aria-controls="navSpotMenu" aria-expanded="false">景点</a>
+        <div class="nav-dropdown-menu" id="navSpotMenu"></div>
+      </div>
       <a href="west-lake.html">上一个</a>
       <a href="potala-palace.html">下一个</a>
     </div>
@@ -31,9 +35,9 @@
   </header>
   <div class="carousel">
     <div class="carousel-track">
-      <div class="carousel-slide" style="background-image:url(../assets/images/guilin-1.jpg),linear-gradient(135deg,#1b5e20,#66bb6a)"></div>
-      <div class="carousel-slide" style="background-image:url(../assets/images/guilin-2.jpg),linear-gradient(135deg,#2e7d32,#81c784)"></div>
-      <div class="carousel-slide" style="background-image:url(../assets/images/guilin-3.jpg),linear-gradient(135deg,#1b5e20,#a5d6a7)"></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#1b5e20,#66bb6a)"><img src="../assets/images/guilin-1.jpg" alt="桂林山水 第 1 张实景照片" loading="lazy" decoding="async" /></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#2e7d32,#81c784)"><img src="../assets/images/guilin-2.jpg" alt="桂林山水 第 2 张实景照片" loading="lazy" decoding="async" /></div>
+      <div class="carousel-slide" style="background:linear-gradient(135deg,#1b5e20,#a5d6a7)"><img src="../assets/images/guilin-3.jpg" alt="桂林山水 第 3 张实景照片" loading="lazy" decoding="async" /></div>
     </div>
     <button class="carousel-btn prev" aria-label="上一张"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
     <button class="carousel-btn next" aria-label="下一张"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
@@ -53,6 +57,7 @@
       <h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>景点简介</h2>
       <p>桂林位于广西壮族自治区东北部，以喀斯特地貌闻名于世。漓江两岸峰林耸立，形态万千，清澈的江水倒映着青山，构成了一幅绝美的山水画卷。"桂林山水甲天下"并非虚言——这里的山、水、洞、石四绝交相辉映。</p>
       <p>从桂林到阳朔的漓江精华段约 83 公里，沿途九马画山、黄布倒影、二十元人民币背景图等经典景致令人目不暇接。阳朔西街的烟火气与十里画廊的田园风光，让桂林之行兼具自然与人文之美。</p>
+      <p>核心看点是漓江兴坪—杨堤段的峰林倒影与阳朔的田园喀斯特，九马画山、黄布倒影都集中在这一段。建议桂林进、阳朔出，山上（相公山、老寨）与水上（游船或竹筏）各安排一次——适合想在一个目的地同时收获山水、田园与古镇节奏的旅行者。</p>
     </section>
     <section class="detail-section" id="transport">
       <h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>交通指南</h2>
@@ -69,6 +74,9 @@
         <li>阳朔十里画廊：免费（观光车 30 元可选）</li>
         <li>象鼻山：55 元；芦笛岩：90 元；龙脊梯田：80 元</li>
         <li>印象·刘三姐演出：198-680 元</li>
+        <li><strong>票价档位</strong>：所列漓江游船、银子岩、龙脊梯田等均为成人价，全日制本科及以下学生与未成年人凭证可享半价或优惠票</li>
+        <li><strong>老人 / 儿童</strong>：60 周岁以上老人、1.2 米以下儿童在多数景点享受免票或优惠；漓江游船与遇龙河竹筏对儿童年龄、身高有单独的安全要求，需现场核实</li>
+        <li><strong>优惠政策</strong>：现役军人、残疾人等按景区公示享受门票减免；游船票与《印象·刘三姐》演出票通常只有折扣而非免票</li>
       </ul>
     </section>
     <section class="detail-section" id="routes">
@@ -95,6 +103,7 @@
         <li><strong>啤酒鱼</strong>：阳朔名菜，漓江鱼用啤酒烹制，鲜嫩入味</li>
         <li><strong>田螺酿</strong>：田螺肉混合猪肉酿回螺壳，特色风味</li>
         <li>阳朔西街餐饮选择丰富，人均 40-80 元</li>
+        <li><strong>推荐餐厅</strong>：桂林米粉建议在老字号粉店堂食，人均 10-20 元；正阳街、东西巷一带本地菜馆集中，人均 50-100 元；阳朔啤酒鱼建议选西街以外明码标价的馆子，人均 60-120 元</li>
       </ul>
     </section>
     <section class="detail-section" id="stay">
@@ -103,6 +112,7 @@
         <li><strong>桂林市区</strong>：两江四湖周边，150-400 元/晚</li>
         <li><strong>阳朔</strong>：西街附近热闹但吵，推荐遇龙河畔民宿，200-600 元/晚</li>
         <li>住阳朔可深度游玩，免去往返桂林的时间</li>
+        <li><strong>预订建议</strong>：漓江游船、遇龙河竹筏与《印象·刘三姐》都需要提前购票选位，节假日建议至少提前 3-5 天；住宿可按桂林 2 晚 + 阳朔 2 晚分配，西街周边夜间热闹，浅眠者建议选离酒吧街稍远的客栈</li>
       </ul>
     </section>
     <section class="detail-section" id="tips">
@@ -112,6 +122,7 @@
         <li>遇龙河竹筏注意防晒和水溅</li>
         <li>龙脊梯田路远，需单独安排一天</li>
         <li>必带：防晒霜、舒适鞋子、雨具</li>
+        <li><strong>文化禁忌</strong>：龙脊梯田是壮族、瑶族居民仍在耕作的生活空间，参观时不要踏入私人田块、不要擅自进入民居；乘竹筏需穿好救生衣并听从筏工安排</li>
       </ul>
     </section>
     <nav class="spot-nav">
