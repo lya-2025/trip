@@ -18,3 +18,9 @@ __pycache__/
 # OS
 .DS_Store
 Thumbs.db
+
+# Tool caches (generated, not part of the site)
+.zread/
+
+# Local verification artifacts (screenshots / logs)
+.verify/
