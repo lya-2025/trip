@@ -63,8 +63,7 @@ function renderCards(spots) {
   grid.innerHTML = spots.map((s, i) => `
     <a class="card" href="spots/${s.id}.html" tabindex="0" style="animation-delay:${i * 0.05}s">
       <div class="card-img" style="background:${s.gradient}">
-        <img src="${cardImage(s)}" alt="${s.name}风光" loading="lazy" decoding="async"
-             onerror="this.remove()" />
+        <img src="${cardImage(s)}" alt="${s.name}风光" loading="lazy" decoding="async" />
       </div>
       <div class="card-body">
         <h3>${s.name}</h3>
@@ -234,8 +233,18 @@ function initSectionNav() {
   });
 }
 
+/* ===== Image Fallback ===== */
+/* §8.3 图片加载失败时隐藏 <img>，露出下层渐变占位符 */
+function initImageFallback() {
+  document.addEventListener('error', (e) => {
+    const el = e.target;
+    if (el && el.tagName === 'IMG') el.style.display = 'none';
+  }, true);
+}
+
 /* ===== Init ===== */
 document.addEventListener('DOMContentLoaded', async () => {
+  initImageFallback();
   initNav();
   initBackTop();
   initCarousel();
