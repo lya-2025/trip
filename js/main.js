@@ -1,15 +1,15 @@
 /* ===== Spot Data (inline fallback for file:// protocol) ===== */
 const FALLBACK_SPOTS = [
-  {"id":"great-wall","name":"八达岭长城","city":"北京","category":"历史人文","tagline":"不到长城非好汉","summary":"万里长城最具代表性的一段，雄伟壮观，是中华民族的象征。","gradient":"linear-gradient(135deg,#4a3728,#8b6914)","duration":"1 天","price":"40 元起","bestSeason":"4-10 月","elevation":"1015 米","audience":"家庭 / 摄影 / 历史","budget":"200-500 元/人","tags":["历史","徒步","摄影"]},
-  {"id":"forbidden-city","name":"故宫博物院","city":"北京","category":"历史人文","tagline":"紫禁城六百年","summary":"世界上现存规模最大、保存最完整的木质结构古建筑群。","gradient":"linear-gradient(135deg,#7a1f1f,#c0392b)","duration":"1 天","price":"60 元","bestSeason":"全年","elevation":"44 米","audience":"家庭 / 历史 / 文化","budget":"200-400 元/人","tags":["皇家","文物","建筑"]},
-  {"id":"terracotta-army","name":"秦始皇兵马俑","city":"陕西西安","category":"历史人文","tagline":"世界第八大奇迹","summary":"秦始皇陵的陪葬坑，数千件陶俑列阵，震撼人心。","gradient":"linear-gradient(135deg,#5d4037,#8d6e63)","duration":"半天","price":"120 元","bestSeason":"3-11 月","elevation":"400 米","audience":"历史 / 考古 / 家庭","budget":"300-600 元/人","tags":["历史","考古","奇迹"]},
-  {"id":"zhangjiajie","name":"张家界国家森林公园","city":"湖南张家界","category":"自然风光","tagline":"阿凡达悬浮山原型","summary":"石英砂岩峰林地貌，三千奇峰拔地而起，八百秀水蜿蜒其中。","gradient":"linear-gradient(135deg,#1b5e20,#43a047)","duration":"2 天","price":"228 元","bestSeason":"4-11 月","elevation":"1262 米","audience":"摄影 / 徒步 / 冒险","budget":"500-1000 元/人","tags":["自然","奇峰","玻璃栈道"]},
-  {"id":"jiuzhaigou","name":"九寨沟","city":"四川阿坝","category":"自然风光","tagline":"人间仙境童话世界","summary":"以翠海、叠瀑、彩林、雪峰著称，水色变幻万千如童话世界。","gradient":"linear-gradient(135deg,#006064,#00bcd4)","duration":"1-2 天","price":"169 元","bestSeason":"9-11 月","elevation":"3100 米","audience":"摄影 / 自然 / 家庭","budget":"500-1200 元/人","tags":["自然","湖泊","彩林"]},
-  {"id":"huangshan","name":"黄山","city":"安徽黄山","category":"自然风光","tagline":"五岳归来不看山","summary":"以奇松、怪石、云海、温泉四绝闻名天下，中国画里的山水。","gradient":"linear-gradient(135deg,#37474f,#78909c)","duration":"2 天","price":"190 元","bestSeason":"3-11 月","elevation":"1864 米","audience":"摄影 / 徒步 / 自然","budget":"500-1200 元/人","tags":["自然","云海","奇松"]},
-  {"id":"west-lake","name":"西湖","city":"浙江杭州","category":"历史人文","tagline":"欲把西湖比西子","summary":"中国十大风景名胜之一，湖光山色与人文古迹交相辉映。","gradient":"linear-gradient(135deg,#1a237e,#3949ab)","duration":"1 天","price":"免费","bestSeason":"3-5 月 / 9-11 月","elevation":"7 米","audience":"家庭 / 文化 / 休闲","budget":"100-300 元/人","tags":["人文","湖泊","诗画"]},
-  {"id":"guilin","name":"桂林山水","city":"广西桂林","category":"自然风光","tagline":"桂林山水甲天下","summary":"喀斯特地貌峰林与清澈漓江构成绝美山水画卷。","gradient":"linear-gradient(135deg,#1b5e20,#66bb6a)","duration":"2 天","price":"215 元","bestSeason":"4-10 月","elevation":"150 米","audience":"摄影 / 自然 / 家庭","budget":"400-900 元/人","tags":["自然","漓江","喀斯特"]},
-  {"id":"potala-palace","name":"布达拉宫","city":"西藏拉萨","category":"历史人文","tagline":"雪域高原的圣殿","summary":"世界上海拔最高的宫殿，藏传佛教圣地，建筑与信仰的巅峰之作。","gradient":"linear-gradient(135deg,#4a148c,#7b1fa2)","duration":"半天","price":"200 元","bestSeason":"5-10 月","elevation":"3700 米","audience":"文化 / 摄影 / 朝圣","budget":"800-2000 元/人","tags":["文化","宗教","高原"]},
-  {"id":"lijiang","name":"丽江古城","city":"云南丽江","category":"历史人文","tagline":"高原上的纳西古镇","summary":"八百年历史的纳西族古镇，小桥流水与雪山相映，浪漫悠闲。","gradient":"linear-gradient(135deg,#3e2723,#795548)","duration":"2 天","price":"50 元","bestSeason":"全年","elevation":"2400 米","audience":"休闲 / 文化 / 摄影","budget":"300-800 元/人","tags":["人文","古镇","纳西文化"]}
+  {"id":"great-wall","name":"八达岭长城","city":"北京","category":"历史人文","tagline":"不到长城非好汉","summary":"万里长城最具代表性的一段，雄伟壮观，是中华民族的象征。","gradient":"linear-gradient(135deg,#4a3728,#8b6914)","image":"assets/images/great-wall-1.jpg","duration":"1 天","price":"40 元起","bestSeason":"4-10 月","elevation":"1015 米","audience":"家庭 / 摄影 / 历史","budget":"200-500 元/人","tags":["历史","徒步","摄影"]},
+  {"id":"forbidden-city","name":"故宫博物院","city":"北京","category":"历史人文","tagline":"紫禁城六百年","summary":"世界上现存规模最大、保存最完整的木质结构古建筑群。","gradient":"linear-gradient(135deg,#7a1f1f,#c0392b)","image":"assets/images/forbidden-city-1.jpg","duration":"1 天","price":"60 元","bestSeason":"全年","elevation":"44 米","audience":"家庭 / 历史 / 文化","budget":"200-400 元/人","tags":["皇家","文物","建筑"]},
+  {"id":"terracotta-army","name":"秦始皇兵马俑","city":"陕西西安","category":"历史人文","tagline":"世界第八大奇迹","summary":"秦始皇陵的陪葬坑，数千件陶俑列阵，震撼人心。","gradient":"linear-gradient(135deg,#5d4037,#8d6e63)","image":"assets/images/terracotta-army-1.jpg","duration":"半天","price":"120 元","bestSeason":"3-11 月","elevation":"400 米","audience":"历史 / 考古 / 家庭","budget":"300-600 元/人","tags":["历史","考古","奇迹"]},
+  {"id":"zhangjiajie","name":"张家界国家森林公园","city":"湖南张家界","category":"自然风光","tagline":"阿凡达悬浮山原型","summary":"石英砂岩峰林地貌，三千奇峰拔地而起，八百秀水蜿蜒其中。","gradient":"linear-gradient(135deg,#1b5e20,#43a047)","image":"assets/images/zhangjiajie-1.jpg","duration":"2 天","price":"228 元","bestSeason":"4-11 月","elevation":"1262 米","audience":"摄影 / 徒步 / 冒险","budget":"500-1000 元/人","tags":["自然","奇峰","玻璃栈道"]},
+  {"id":"jiuzhaigou","name":"九寨沟","city":"四川阿坝","category":"自然风光","tagline":"人间仙境童话世界","summary":"以翠海、叠瀑、彩林、雪峰著称，水色变幻万千如童话世界。","gradient":"linear-gradient(135deg,#006064,#00bcd4)","image":"assets/images/jiuzhaigou-1.jpg","duration":"1-2 天","price":"169 元","bestSeason":"9-11 月","elevation":"3100 米","audience":"摄影 / 自然 / 家庭","budget":"500-1200 元/人","tags":["自然","湖泊","彩林"]},
+  {"id":"huangshan","name":"黄山","city":"安徽黄山","category":"自然风光","tagline":"五岳归来不看山","summary":"以奇松、怪石、云海、温泉四绝闻名天下，中国画里的山水。","gradient":"linear-gradient(135deg,#37474f,#78909c)","image":"assets/images/huangshan-1.jpg","duration":"2 天","price":"190 元","bestSeason":"3-11 月","elevation":"1864 米","audience":"摄影 / 徒步 / 自然","budget":"500-1200 元/人","tags":["自然","云海","奇松"]},
+  {"id":"west-lake","name":"西湖","city":"浙江杭州","category":"历史人文","tagline":"欲把西湖比西子","summary":"中国十大风景名胜之一，湖光山色与人文古迹交相辉映。","gradient":"linear-gradient(135deg,#1a237e,#3949ab)","image":"assets/images/west-lake-1.jpg","duration":"1 天","price":"免费","bestSeason":"3-5 月 / 9-11 月","elevation":"7 米","audience":"家庭 / 文化 / 休闲","budget":"100-300 元/人","tags":["人文","湖泊","诗画"]},
+  {"id":"guilin","name":"桂林山水","city":"广西桂林","category":"自然风光","tagline":"桂林山水甲天下","summary":"喀斯特地貌峰林与清澈漓江构成绝美山水画卷。","gradient":"linear-gradient(135deg,#1b5e20,#66bb6a)","image":"assets/images/guilin-1.jpg","duration":"2 天","price":"215 元","bestSeason":"4-10 月","elevation":"150 米","audience":"摄影 / 自然 / 家庭","budget":"400-900 元/人","tags":["自然","漓江","喀斯特"]},
+  {"id":"potala-palace","name":"布达拉宫","city":"西藏拉萨","category":"历史人文","tagline":"雪域高原的圣殿","summary":"世界上海拔最高的宫殿，藏传佛教圣地，建筑与信仰的巅峰之作。","gradient":"linear-gradient(135deg,#4a148c,#7b1fa2)","image":"assets/images/potala-palace-1.jpg","duration":"半天","price":"200 元","bestSeason":"5-10 月","elevation":"3700 米","audience":"文化 / 摄影 / 朝圣","budget":"800-2000 元/人","tags":["文化","宗教","高原"]},
+  {"id":"lijiang","name":"丽江古城","city":"云南丽江","category":"历史人文","tagline":"高原上的纳西古镇","summary":"八百年历史的纳西族古镇，小桥流水与雪山相映，浪漫悠闲。","gradient":"linear-gradient(135deg,#3e2723,#795548)","image":"assets/images/lijiang-1.jpg","duration":"2 天","price":"50 元","bestSeason":"全年","elevation":"2400 米","audience":"休闲 / 文化 / 摄影","budget":"300-800 元/人","tags":["人文","古镇","纳西文化"]}
 ];
 
 let allSpots = [];
@@ -48,6 +48,11 @@ const ICONS = {
 };
 
 /* ===== Home Page: Render Cards ===== */
+/* §8.2 缩略图优先取 image 字段，缺失时按 id 约定回落 */
+function cardImage(s) {
+  return s.image || `assets/images/${s.id}-1.jpg`;
+}
+
 function renderCards(spots) {
   const grid = document.getElementById('grid');
   if (!grid) return;
@@ -57,7 +62,10 @@ function renderCards(spots) {
   }
   grid.innerHTML = spots.map((s, i) => `
     <a class="card" href="spots/${s.id}.html" tabindex="0" style="animation-delay:${i * 0.05}s">
-      <div class="card-img" style="background-image:url('assets/images/${s.id}-1.jpg'),${s.gradient}"></div>
+      <div class="card-img" style="background:${s.gradient}">
+        <img src="${cardImage(s)}" alt="${s.name}风光" loading="lazy" decoding="async"
+             onerror="this.remove()" />
+      </div>
       <div class="card-body">
         <h3>${s.name}</h3>
         <div class="city">${s.city}</div>
@@ -70,6 +78,16 @@ function renderCards(spots) {
       </div>
     </a>
   `).join('');
+}
+
+/* ===== Spot Dropdown Menu (home + detail pages) ===== */
+function renderSpotMenu(spots) {
+  const menu = document.querySelector('.nav-dropdown-menu');
+  if (!menu) return;
+  const prefix = document.getElementById('grid') ? 'spots/' : '';
+  menu.innerHTML = spots.map(s =>
+    `<a href="${prefix}${s.id}.html">${s.name}</a>`
+  ).join('');
 }
 
 /* ===== Home Page: Search & Filter ===== */
@@ -121,19 +139,40 @@ function initNav() {
   const toggle = document.querySelector('.nav-toggle');
   const links = document.querySelector('.nav-links');
   if (toggle && links) {
-    toggle.addEventListener('click', () => links.classList.toggle('open'));
+    if (!links.id) links.id = 'navLinks';
+    toggle.setAttribute('aria-controls', links.id);
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.addEventListener('click', () => {
+      toggle.setAttribute('aria-expanded', String(links.classList.toggle('open')));
+    });
   }
   const dropdown = document.querySelector('.nav-dropdown');
   if (dropdown) {
     const trigger = dropdown.querySelector('.nav-dropdown-trigger');
     const menu = dropdown.querySelector('.nav-dropdown-menu');
-    if (trigger) {
+    if (trigger && menu) {
+      if (!menu.id) menu.id = 'navSpotMenu';
+      trigger.setAttribute('aria-controls', menu.id);
+      trigger.setAttribute('aria-haspopup', 'true');
+      trigger.setAttribute('aria-expanded', 'false');
+      const setOpen = (open) => {
+        dropdown.classList.toggle('open', open);
+        trigger.setAttribute('aria-expanded', String(open));
+      };
       trigger.addEventListener('click', (e) => {
         e.preventDefault();
-        dropdown.classList.toggle('open');
+        setOpen(!dropdown.classList.contains('open'));
       });
       document.addEventListener('click', (e) => {
-        if (!dropdown.contains(e.target)) dropdown.classList.remove('open');
+        if (!dropdown.contains(e.target)) setOpen(false);
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape') return;
+        setOpen(false);
+        if (toggle && links) {
+          links.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+        }
       });
     }
   }
@@ -202,18 +241,14 @@ document.addEventListener('DOMContentLoaded', async () => {
   initCarousel();
   initSectionNav();
 
+  /* §5.3 通用导航栏（含景点下拉）在首页与详情页都要可用 */
+  allSpots = await loadSpots();
+  renderSpotMenu(allSpots);
+
   const grid = document.getElementById('grid');
   if (grid) {
-    allSpots = await loadSpots();
     initSearch();
     initFilter();
     renderCards(allSpots);
-
-    const dropdownMenu = document.querySelector('.nav-dropdown-menu');
-    if (dropdownMenu) {
-      dropdownMenu.innerHTML = allSpots.map(s =>
-        `<a href="spots/${s.id}.html">${s.name}</a>`
-      ).join('');
-    }
   }
 });

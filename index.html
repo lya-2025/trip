@@ -13,16 +13,16 @@
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
       Trip
     </a>
-    <button class="nav-toggle" aria-label="菜单">
+    <button class="nav-toggle" aria-label="菜单" aria-controls="navLinks" aria-expanded="false">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
     </button>
-    <div class="nav-links">
+    <div class="nav-links" id="navLinks">
       <a href="index.html" class="active">首页</a>
       <div class="nav-dropdown">
-        <a href="#" class="nav-dropdown-trigger">景点</a>
-        <div class="nav-dropdown-menu"></div>
+        <a href="#" class="nav-dropdown-trigger" aria-haspopup="true" aria-controls="navSpotMenu" aria-expanded="false">景点</a>
+        <div class="nav-dropdown-menu" id="navSpotMenu"></div>
       </div>
-      <a href="旅行攻略网站需求.md">需求文档</a>
+      <a href="README.md">项目说明</a>
     </div>
   </nav>
 
@@ -47,6 +47,62 @@
 
   <!-- Card Grid -->
   <main class="grid" id="grid"></main>
+
+  <!-- Recommended Routes -->
+  <section class="routes" aria-labelledby="routes-title">
+    <div class="routes-head">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+      <h2 id="routes-title">推荐路线</h2>
+    </div>
+    <p class="routes-desc">按主题串联多个景点的跨城行程建议，可按假期长度与体力自由增减停留时间。</p>
+    <div class="routes-grid">
+      <article class="route-card">
+        <h3>历史人文 4 日</h3>
+        <div class="route-days">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          3 个景点 · 建议 4 天
+        </div>
+        <div class="route-stops">
+          <a href="spots/great-wall.html">八达岭长城</a>
+          <span class="route-arrow" aria-hidden="true"></span>
+          <a href="spots/forbidden-city.html">故宫博物院</a>
+          <span class="route-arrow" aria-hidden="true"></span>
+          <a href="spots/terracotta-army.html">秦始皇兵马俑</a>
+        </div>
+        <p class="route-note">北京段两天内完成长城与故宫，长城建议一早出发避开人流；西安段以兵马俑为核心，可与城墙、回民街拼成半日到一日。</p>
+      </article>
+      <article class="route-card">
+        <h3>江南山水 5 日</h3>
+        <div class="route-days">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          3 个景点 · 建议 5 天
+        </div>
+        <div class="route-stops">
+          <a href="spots/west-lake.html">西湖</a>
+          <span class="route-arrow" aria-hidden="true"></span>
+          <a href="spots/huangshan.html">黄山</a>
+          <span class="route-arrow" aria-hidden="true"></span>
+          <a href="spots/guilin.html">桂林山水</a>
+        </div>
+        <p class="route-note">杭州到黄山、黄山到桂林均有高铁或航班衔接，适合春秋季出行；漓江与阳朔可作为桂林段的延伸，建议预留充足骑行与乘船时间。</p>
+      </article>
+      <article class="route-card">
+        <h3>高原秘境 6 日</h3>
+        <div class="route-days">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          3 个景点 · 建议 6-8 天
+        </div>
+        <div class="route-stops">
+          <a href="spots/jiuzhaigou.html">九寨沟</a>
+          <span class="route-arrow" aria-hidden="true"></span>
+          <a href="spots/lijiang.html">丽江古城</a>
+          <span class="route-arrow" aria-hidden="true"></span>
+          <a href="spots/potala-palace.html">布达拉宫</a>
+        </div>
+        <p class="route-note">自川西经滇西北一路向西，海拔先降后升，节奏相对友好；进入拉萨段建议预留一至两天适应高原，并提前确认布达拉宫的预约与参观时段安排。</p>
+      </article>
+    </div>
+  </section>
 
   <!-- Footer -->
   <footer class="footer">
